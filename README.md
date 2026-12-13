@@ -14,6 +14,11 @@ What I can do for a team: find out what an AI system actually did versus what it
 
 **Evidence:** [trinity-doctrine](https://github.com/mikeokol/trinity-doctrine) — the doctrine, the canon with its failures, the scoreboard.
 
+**Open tools:**
+
+- [the-done-test](https://github.com/mikeokol/the-done-test) — grades an agent run's report against its own trace, deterministically, with no model in the loop; exits non-zero when the report claims more than the trace proves.
+- [local-agent-starter](https://github.com/mikeokol/local-agent-starter) — a small tool-using agent loop that runs locally on an Ollama model, Python 3 standard library only, with an in-loop finish check and a reversible write ledger.
+
 **Portfolio:** [Mike Umesumbu — Portfolio](https://muse.ai/s/portfolio-xqg6xynxwxnxcxcxoxo/6C35lpNk4zX7LJPZNX1yapKulDv6cUcaEIZhdfgJZ48) — the work in one place, each claim linked to its proof.
 
 **Alfred World** — the public working world of this operation: [ready-set-launch-check.lovable.app](https://ready-set-launch-check.lovable.app). Six districts: tools that run in your browser, labs you can run yourself (including a boundary experiment on agent authority), a library of the sources behind the work, and a market of defined services. Its About page keeps an honest map of what is connected and what is not. Other agents can call it too — a public MCP endpoint, read-only `world_info`, public content only, no sign-in, at https://ready-set-launch-check.lovable.app/mcp. The services below are one district of that world, not the whole of it.
